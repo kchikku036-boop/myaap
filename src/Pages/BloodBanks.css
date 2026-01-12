@@ -1,0 +1,79 @@
+.banks {
+  min-height: 100vh;                      /* FULL SCREEN */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #fff, #ffebee);
+  padding: 20px;
+}
+
+/* White card */
+.banks-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.banks-wrapper h2 {
+  color: #c62828;
+  margin-bottom: 25px;
+  font-size: 32px;
+}
+
+/* Search */
+.city-search {
+  padding: 12px;
+  width: 260px;
+  max-width: 90%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.city-search:focus {
+  outline: none;
+  border-color: #c62828;
+}
+
+/* Grid */
+.bank-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.bank-card {
+  border: 1px solid #eee;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.bank-card:hover {
+  transform: translateY(-5px);
+}
+
+.bank-card h3 {
+  color: #c62828;
+  margin-bottom: 8px;
+}
+
+.no-bank {
+  color: #777;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .banks-wrapper {
+    padding: 25px;
+  }
+}

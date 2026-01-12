@@ -1,0 +1,86 @@
+.findblood {
+  min-height: 100vh;                   
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #fff, #ffebee);
+  padding: 20px;
+}
+
+
+.findblood-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.findblood-wrapper h2 {
+  color: #c62828;
+  margin-bottom: 25px;
+  font-size: 32px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.search-box select,
+.search-box input {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  min-width: 200px;
+}
+
+.search-box input:focus,
+.search-box select:focus {
+  outline: none;
+  border-color: #c62828;
+}
+
+
+.donor-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+
+.donor-card {
+  border: 1px solid #eee;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.donor-card:hover {
+  transform: translateY(-5px);
+}
+
+.donor-card h3 {
+  color: #c62828;
+  margin-bottom: 8px;
+}
+
+.no-result {
+  color: #777;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+
+@media (max-width: 768px) {
+  .findblood-wrapper {
+    padding: 25px;
+  }
+}
